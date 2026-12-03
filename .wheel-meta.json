@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1069,
+  "structure": "umbrella",
+  "slug": "homeloanbrokernorthbrisbane-116",
+  "project": "mortgage-broker-north-brisbane-common-mistakes-7ac4d2baabc41d3f",
+  "parent_t1_ref": "homeloanbrokernorthbrisbane-156",
+  "node_role": "feeder",
+  "money_target": "homeloanbrokernorthbrisbane.com.au",
+  "primary_kw": "mortgage broker north brisbane common mistakes",
+  "intended_url": "http://mortgage-broker-north-brisbane-common-mistakes-7ac4d2baabc41d3f.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "93d464a0680c666e",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/mortgage-broker-north-brisbane-timeline-ae651e65cd473878131937e/",
+      "anchor": "more on mortgage broker north brisbane timeline",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
